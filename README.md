@@ -135,3 +135,5 @@ Run `python -m pip install -r requirements.txt`, then `python -m streamlit run a
 This separate baseline fits character TF-IDF and logistic regression to descriptions and generated variants from the 70-function CSV. It does not load the notebook pickle files, call external models or execute device commands. Exact target, intent and margin checks can abstain. Scores are uncalibrated.
 
 Run `python -m pytest -q` for the phrase and inventory checks. These are regression examples, not a representative independent accuracy benchmark. The coefficient size excludes vocabulary, runtime and data. Embedded deployment still needs hardware testing.
+
+The predictor also abstains on multiple distinct targets, conditional wording, common scheduling phrases and negation with curly apostrophes. The phrase checks include two basic commands per catalog label. They measure regression coverage, not independent accuracy.
